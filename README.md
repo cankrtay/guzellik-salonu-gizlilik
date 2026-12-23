@@ -1,2 +1,1 @@
-# guzellik-salonu-gizlilik
-Guzellik Salonu Simulatoru 3D: gizlilik politikasi ve destek
+Güzellik Salonu Simülatörü 3D: gizlilik politikası ve destek sayfası / privacy policy and support page
